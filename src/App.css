@@ -182,3 +182,13 @@
     border-right-color: var(--border);
   }
 }
+
+/* Vinsen */
+.folder-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 18px rgba(0,0,0,0.3);
+}
+.binder:hover {
+  transform: scale(1.15);
+  z-index: 2;
+}

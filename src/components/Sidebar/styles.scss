@@ -1,0 +1,22 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  padding: 20px;
+}
+
+.sidebar-title {
+  margin-bottom: 20px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+}
